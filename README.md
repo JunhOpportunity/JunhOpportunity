@@ -9,8 +9,8 @@
 24-03-01 ~ 24-07-01 : Working on outsourcing of **Hanwha Solution**
 
 ## Projects
-### Youreca V2 (2026-07 ~ )
-> 4년 전 진행했던 프로젝트를 최신 기술과 함께 결합해 다시 구축하고 구현하는 프로젝트
+### [Youreca V2](https://github.com/JunhOpportunity/youreca-v2) (2026-07 ~ )
+> 4년 전 진행했던 프로젝트를 최신 기술과 함께 결합해 다시 구축하고 구현하는 프로젝트 <FE, BE>
 
 ### Guitar-Practice-Support-SW (2026-03 ~ )
 > 컴퓨터 비전 기반 실시간 기타 지판 인식 및 악보 자동 디지털 파싱을 지원하는 '실시간 AI 기타 연습 가이드' 프로그램 <FE, BE, Team Leader>
